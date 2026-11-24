@@ -457,7 +457,7 @@ DEPENDENCIES
   pagy (~> 43.8)
   propshaft
   puma (>= 5.0)
-  rails (~> 8.1.4)
+  rails (~> 8.1)
   rubocop (~> 1.92)
   rubocop-rails-omakase
   selenium-webdriver
@@ -474,7 +474,7 @@ DEPENDENCIES
   web-console
 
 RUBY VERSION
-  ruby 4.0.0p0
+  ruby 4.0.10
 
 BUNDLED WITH
   4.0.12
