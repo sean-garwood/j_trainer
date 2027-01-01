@@ -73,9 +73,9 @@ gem "tailwindcss-rails", "~> 4.7"
 gem "cancancan"
 
 # Pagination
-gem "pagy", "~> 43.8"
+gem "pagy", "~> 43.9"
 
-gem "csv", "~> 3.3"
+gem "csv", "~> 3.4"
 
 # Levenshtein distance for fuzzy response matching
 gem "amatch"
